@@ -1,0 +1,62 @@
+{
+
+  "initial_states": {
+    "CHP_Generation": 15,
+    "CHP_on": 1,
+    "SoC": 0.9,
+    "Remaining_Up_Time": 0,
+    "Remaining_Down_Time": 0
+  },
+
+  "scenarios": {
+    "prated_etot_scenarios": [
+      {"Prated": 0.5, "Etot": 2},
+      {"Prated": 1, "Etot": 4},
+      {"Prated": 2, "Etot": 8}
+    ],
+    "PV_Multiplier": [2, 3, 4, 5]
+  },
+
+  "optimization_parameters": {
+    "Efficiency": 0.92,
+    "Rampup_Rate": 10,
+    "Rampdown_Rate": 10,
+    "min_up_time": 5,
+    "min_down_time": 5,
+    "Pbuy_limit": 10,
+    "Psell_limit": 10,
+    "Daily_off_limit": 6,
+    "Service_Charge": 29.879116,
+    "Facilities_Charge": 20.845,
+    "Non_Ratcheted_Demand_Charge": 60.092,
+    "Demand_Charge": 298.788,
+    "Variable_Charge_On_Peak": 9.979,
+    "Variable_Charge_Off_Peak": 7.325,
+    "Local_Access_Fees": 15.507,        
+    "Big_M_Battery": 2.790971602,
+    "Big_M_Basecase": 5,
+    "SoC_bounds": [0.10, 0.90]
+  },
+
+  "financial_parameters": {
+    "USD_CAD_Rate": 1.43,
+    "interest_rate": 0.0275,  
+    "inflation_rate": 0.026,
+    "Planning years" : [2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034,2035,2036,2037,2038]
+  },
+
+  "pv_battery_costs": {
+    "Battery_Size": [0.5, 1, 2],
+    "PV_Installed": [0.8, 1.2, 1.6, 2.0],
+    "Battery_Capital_Cost":2040447, 
+    "OM_Cost_per_MW_Battery": 49168,   
+    "PV_Capital_Cost": 871000,     
+    "OM_Cost_per_MW_PV": 2.487          
+  },
+
+ "References":{
+  "Interest rate reference": "https://stories.td.com/ca/en/article/bank-of-canada-interest-rate-march-2025",
+  "Inflation rate"         : "https://www150.statcan.gc.ca/n1/daily-quotidien/250318/dq250318a-eng.htm",
+   "Local Access Fees"     : "https://www.calgary.ca/our-finances/facts/energy-costs.html?redirect=/franchisefees"
+ }
+}
